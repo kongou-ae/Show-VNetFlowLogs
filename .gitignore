@@ -1,0 +1,40 @@
+# PowerShell
+*.ps1xml
+*.psd1
+*.psm1~
+
+# Output files
+*.csv
+*.json
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.download
+*.decompressed
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Azure credentials (if accidentally saved)
+*.azureauth
+*.publishsettings
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
