@@ -2,6 +2,8 @@
 
 This repository contains a PowerShell script to list and parse Azure VNet Flow Logs stored in a storage account container and display them as a table or export to CSV.
 
+![GridView Display Example](images.png)
+
 Prerequisites
 - PowerShell 5.1+ or PowerShell 7+
 - Az PowerShell module (Az.Storage)
@@ -50,6 +52,21 @@ Example
 # Filter logs from a specific date to now
 .\Show-VNetFlowLogs.ps1 -StorageAccountName mystorage -ContainerName 'insights-logs-flowlogflowevent' -StartDate '2025-12-19'
 ```
+
+## Output
+
+The script provides two output methods:
+
+1. **GridView Display**: Results are displayed in an interactive Out-GridView window where you can:
+   - Sort by clicking column headers
+   - Filter using the search box
+   - Select specific rows and click OK to export filtered results to a separate CSV file
+   - View all flow log details in a user-friendly interface
+
+2. **CSV Export**: All results are automatically exported to a CSV file:
+   - Default filename format: `vnet-flow-logs-YYYYMMDD-HHmmss.csv`
+   - Custom filename can be specified with `-OutputCsv` parameter
+   - Selected rows from GridView can be exported to an additional filtered CSV file
 
 Notes
 - The script downloads blobs to the system temp directory and removes them after processing.
